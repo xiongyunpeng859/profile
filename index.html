@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>熊云鹏 | VLA 与具身智能算法工程师 · 真机作品集</title>
+  <meta name="description" content="熊云鹏个人作品集：聚焦 VLA、Robot Learning、强化学习与真实机器人操作部署，展示 9 项仿真与真机闭环 Demo。">
+  <meta property="og:title" content="熊云鹏 | VLA 与具身智能算法工程师 · 真机作品集">
+  <meta property="og:description" content="从机器人数据采集、VLA 策略训练到真实硬件闭环部署的完整项目展示。">
+  <link rel="preload" as="image" href="media/profile.jpg">
+  <link rel="preload" as="image" href="media/tum-logo.svg">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#overview">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>熊云鹏</span>
+        <span class="brand-sub">VLA &amp; EMBODIED AI</span>
+      </a>
+
+      <nav class="topnav" aria-label="主导航">
+        <a href="#work">精选 Demo</a>
+        <a href="#awards">奖项荣誉</a>
+        <a href="#experience">教育背景</a>
+        <a href="#capabilities">工程闭环</a>
+        <a href="#languages">语言能力</a>
+        <a class="nav-cta" href="mailto:509834585@qq.com">联系我</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero-wrap" id="overview">
+      <div class="container">
+        <div class="hero-panel">
+          <div class="hero-grid">
+            <div>
+              <span class="status-pill">EMBODIED AI · VLA ENGINEERING · REAL-ROBOT PORTFOLIO</span>
+              <h1 class="hero-title"><span>让模型看见，驱动真实机器人。</span></h1>
+              <p class="hero-subtitle">具身智能 / VLA 算法工程师 · Robot Learning 与真机部署</p>
+              <p class="hero-lead">慕尼黑工业大学汽车工程（AI 方向）硕士在读，机械设计制造及自动化本科综合排名 Top 1%。专注具身智能与视觉-语言-动作模型（VLA），能够独立打通机器人数据采集、策略训练、强化学习微调与真实硬件闭环部署。</p>
+
+              <div class="hero-tags">
+                <span>OpenPI / π0.5</span>
+                <span>RL Token 残差强化学习</span>
+                <span>Sim-to-Real / MuJoCo</span>
+                <span>视觉失败检测与闭环恢复</span>
+                <span>真机实时部署</span>
+              </div>
+
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#work">浏览 9 项真机与仿真 Demo</a>
+                <a class="btn btn-ghost" href="#awards">NeurIPS 2026 竞赛第 1 名</a>
+              </div>
+
+              <div class="hero-contact-inline">
+                <span>年龄：26 岁</span>
+                <a href="mailto:509834585@qq.com">邮箱：509834585@qq.com</a>
+                <a href="tel:+8614774710707">电话：14774710707</a>
+              </div>
+            </div>
+
+            <div class="hero-portrait-card">
+              <img src="media/profile.jpg" alt="熊云鹏证件照">
+              <div class="hero-portrait-meta">
+                <strong>熊云鹏</strong>
+                <span>TUM · M.Sc.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-metrics" aria-label="核心指标">
+            <div class="metric-item">
+              <strong>09</strong>
+              <span>仿真与真机闭环 Demo</span>
+            </div>
+            <div class="metric-item">
+              <strong>#1</strong>
+              <span>NeurIPS 2026 RoboSynChallenge</span>
+            </div>
+            <div class="metric-item">
+              <strong>Top 1%</strong>
+              <span>本科专业综合排名第 1</span>
+            </div>
+            <div class="metric-item">
+              <strong>CN / EN / DE</strong>
+              <span>中英德三语工程协作</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Demos -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">FEATURED DEMONSTRATIONS</p>
+            <h2 class="section-title">精选 Demo（仿真训练与真实机器人部署）</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="项目分类筛选">
+            <button class="filter-btn active" type="button" data-filter="all">全部 (9)</button>
+            <button class="filter-btn" type="button" data-filter="vla-rl">VLA 与强化学习</button>
+            <button class="filter-btn" type="button" data-filter="sim2real">Sim-to-Real 与仿真</button>
+            <button class="filter-btn" type="button" data-filter="vision">视觉闭环与灵巧操作</button>
+          </div>
+        </div>
+
+        <div class="demo-grid">
+          <!-- DEMO 06 featured near top or keep sequential? Keep clean DEMO_01..DEMO_09 order -->
+          <article class="demo-card" data-category="vla-rl">
+            <div class="demo-media">
+              <span class="demo-badge">DEMO_01</span>
+              <video controls playsinline preload="metadata" poster="media/posters/pi05-tissue-grasp.jpg" aria-label="播放 π0.5 机械臂抓取纸巾演示">
+                <source src="media/pi05-tissue-grasp.mp4#t=0.1" type="video/mp4">
+              </video>
+            </div>
+            <div class="demo-body">
+              <p class="demo-kicker">VLA POLICY · REAL-WORLD GRASPING</p>
+              <h3>π0.5 纸巾抓取</h3>
+              <p class="demo-summary">围绕柔性、易形变物体搭建完整 VLA 实验链路：自主完成示教数据采集、数据整理、策略训练与真机推理部署，让机械臂根据视觉输入完成纸巾定位、接近与抓取。</p>
+              <div class="demo-tags">
+                <span>示教数据采集</span>
+                <span>π0.5 策略训练</span>
+                <span>真机推理与调试</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="demo-card" data-category="vision">
+            <div class="demo-media">
+              <span class="demo-badge">DEMO_02</span>
+              <video controls playsinline preload="metadata" poster="media/posters/vision-tape-grasp.jpg" aria-label="播放视觉识别抓取黑胶带演示">
+                <source src="media/vision-tape-grasp.mp4#t=0.1" type="video/mp4">
+              </video>
+            </div>
+            <div class="demo-body">
+              <p class="demo-kicker">VISION BASELINE · CLOSED-LOOP GRASP</p>
+              <h3>视觉识别抓取黑胶带</h3>
+              <p class="demo-summary">构建可解释的视觉抓取基线：从相机画面识别目标，完成图像坐标到机器人动作空间的转换，并联调抓取位姿与末端执行器，形成可复现的感知—规划—执行闭环。</p>
+              <div class="demo-tags">
+                <span>目标视觉识别</span>
+                <span>坐标与位姿转换</span>
+                <span>抓取执行闭环</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="demo-card" data-category="vision">
+            <div class="demo-media">
+              <span class="demo-badge">DEMO_03</span>
+              <video controls playsinline preload="metadata" poster="media/posters/agibot-hand-tracking.jpg" aria-label="播放智元机械手轨迹跟踪演示">
+                <source src="media/agibot-hand-tracking.mp4#t=0.1" type="video/mp4">
+              </video>
+            </div>
+            <div class="demo-body">
+              <p class="demo-kicker">DEXTEROUS HAND · TRAJECTORY TRACKING</p>
+              <h3>智元机械手轨迹跟踪</h3>
+              <p class="demo-summary">面向多自由度机械手完成轨迹采集、时序同步与关节指令映射，通过插值、限幅和执行节奏调试，提升复杂手部动作的连续性与可控性。</p>
+              <div class="demo-tags">
+                <span>轨迹记录与清洗</span>
+                <span>关节映射与插值</span>
+                <span>真机跟踪验证</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="demo-card" data-category="vision">
+            <div class="demo-media">
+              <span class="demo-badge">DEMO_04</span>
+              <video controls playsinline preload="metadata" poster="media/posters/pi05-vision-fallback.jpg" aria-label="播放 π0.5 与视觉保底策略演示">
+                <source src="media/pi05-vision-fallback.mp4#t=0.1" type="video/mp4">
+              </video>
+            </div>
+            <div class="demo-body">
+              <p class="demo-kicker">HYBRID SYSTEM · RELIABLE EXECUTION</p>
+              <h3>π0.5 + 视觉保底策略</h3>
+              <p class="demo-summary">将学习策略与传统视觉方案组合成更稳健的执行架构：π0.5 负责语义驱动操作，视觉模块承担目标确认与异常兜底，探索真实场景中可恢复、可验证的 VLA 部署方式。</p>
+              <div class="demo-tags">
+                <span>VLA 主策略</span>
+                <span>视觉确认与兜底</span>
+                <span>失败恢复逻辑</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="demo-card" data-category="sim2real">
+            <div class="demo-media">
+              <span class="demo-badge">DEMO_05</span>
+              <span class="demo-metric-pill">20% → 70%</span>
+              <video controls playsinline preload="metadata" poster="media/posters/pi05-simulation-grasp.jpg" aria-label="播放 π0.5 仿真抓取成功率优化演示">
+                <source src="media/pi05-simulation-grasp.mp4#t=0.1" type="video/mp4">
+              </video>
+            </div>
+            <div class="demo-body">
+              <p class="demo-kicker">SIMULATION GRASPING · SUCCESS RATE 20% → 70%</p>
+              <h3>π0.5 仿真抓取成功率优化</h3>
+              <p class="demo-summary">在仿真环境中打磨 π0.5 的抓取策略：修正动作轨迹中导致失败的抓取片段，并对成功阶段的关键采集帧提高采样权重，结合 DAgger 算法迭代让策略更集中地学习有效动作分布，任务成功率由 20% 提升到 70%。</p>
+              <div class="demo-tags">
+                <span>动作轨迹修正</span>
+                <span>采集帧权重调整</span>
+                <span>DAgger 策略迭代</span>
+                <span>成功率 20% → 70%</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="demo-card" data-category="sim2real">
+            <div class="demo-media">
+              <span class="demo-badge">DEMO_06</span>
+              <span class="demo-metric-pill">3 / 5 SUCCESS</span>
+              <video controls playsinline preload="metadata" poster="media/posters/sim-to-real-finetuning.jpg" aria-label="播放仿真预训练与真机微调三视角同步演示">
+                <source src="media/sim-to-real-finetuning.mp4#t=0.1" type="video/mp4">
+              </video>
+            </div>
+            <div class="demo-body">
+              <p class="demo-kicker">SIM-TO-REAL TRANSFER · 3 / 5 REAL-ROBOT TRIALS</p>
+              <h3>仿真预训练到真机微调</h3>
+              <p class="demo-summary">先利用大规模仿真数据训练出高成功率策略，再用少量官方提供的真机数据进行微调，并在同型号机械臂上验证。目前完成 5 次真机测试，其中 3 次成功。真机数据并非自行采集，且数据环境与当前部署环境存在较大差异；这一结果初步验证了策略从仿真到真实环境的迁移与适配能力。</p>
+              <div class="demo-tags">
+                <span>大规模仿真预训练</span>
+                <span>少量官方真机数据微调</span>
+                <span>三视角同步真机演示</span>
+                <span>真机 3 / 5 成功</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="demo-card" data-category="vla-rl">
+            <div class="demo-media">
+              <span class="demo-badge">DEMO_07</span>
+              <span class="demo-metric-pill">90% SUCCESS</span>
+              <video controls playsinline preload="metadata" poster="media/posters/test-tube-insertion.jpg" aria-label="播放基于 π0.5 与 RL Token 的真机插试管任务演示">
+                <source src="media/test-tube-insertion.mp4#t=0.1" type="video/mp4">
+              </video>
+            </div>
+            <div class="demo-body">
+              <p class="demo-kicker">π0.5 + RL TOKEN · TEST TUBE INSERTION · 90% SUCCESS</p>
+              <h3>π0.5 + RL Token 真机插试管</h3>
+              <p class="demo-summary">采用 π0.5 与 RL Token 方法完成真机插试管任务，在真实机器人上验证机械臂的定位、对准与插入能力。目前任务成功率达到 90%，视频展示完整的真机执行过程。</p>
+              <div class="demo-tags">
+                <span>π0.5 策略</span>
+                <span>RL Token 残差学习</span>
+                <span>试管对准与插入</span>
+                <span>真机成功率 90%</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="demo-card" data-category="vla-rl">
+            <div class="demo-media">
+              <span class="demo-badge">DEMO_08</span>
+              <video controls playsinline preload="metadata" poster="media/posters/vlm-subtask-prompt-routing.jpg" aria-label="播放基于 VLM 的子任务识别与动态 Prompt 调度演示">
+                <source src="media/vlm-subtask-prompt-routing.mp4#t=0.1" type="video/mp4">
+              </video>
+            </div>
+            <div class="demo-body">
+              <p class="demo-kicker">VLM SUBTASK RECOGNITION · DYNAMIC PROMPT ROUTING · π0.5</p>
+              <h3>基于 VLM 的子任务识别与动态 Prompt 调度</h3>
+              <p class="demo-summary">根据 VLM 大模型识别结果，动态切换对应的语言 Prompt，输入给 π0.5，让 VLA 生成当前子任务对应的动作，实现子任务识别、Prompt 调度与动作执行闭环。</p>
+              <div class="demo-tags">
+                <span>VLM 子任务识别</span>
+                <span>动态 Prompt 调度</span>
+                <span>π0.5 动作生成</span>
+                <span>长时序任务执行</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="demo-card" data-category="vla-rl">
+            <div class="demo-media">
+              <span class="demo-badge">DEMO_09</span>
+              <video controls playsinline preload="metadata" poster="media/posters/double-test-tube-manipulation.jpg" aria-label="播放双试管精细操作演示">
+                <source src="media/double-test-tube-manipulation.mp4#t=0.1" type="video/mp4">
+              </video>
+            </div>
+            <div class="demo-body">
+              <p class="demo-kicker">WORLD MODEL REASONING · DAGGER DATA ITERATION</p>
+              <h3>双试管精细操作</h3>
+              <p class="demo-summary">结合世界模型推理与 DAgger 数据持续迭代优化，提升双试管精细操作任务的对准精度与鲁棒性。</p>
+              <div class="demo-tags">
+                <span>双试管精细操作</span>
+                <span>世界模型推理</span>
+                <span>DAgger 数据优化</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Awards -->
+    <section class="section" id="awards">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">HONORS &amp; AWARDS</p>
+            <h2 class="section-title">奖项与荣誉</h2>
+          </div>
+          <p class="section-desc">国际竞赛排名、专业认证与学业表现</p>
+        </div>
+
+        <div class="awards-grid">
+          <article class="award-card featured">
+            <span class="award-tag">FIRST PRIZE</span>
+            <div>
+              <h3>NeurIPS 2026 官方竞赛 RoboSynChallenge｜初赛、决赛团队第 1 名</h3>
+              <p>队名：fmc3（RoboSynChallenge 2026 Official Award Notification · First Prize · Team fmc3-no1）</p>
+            </div>
+          </article>
+
+          <article class="award-card">
+            <span class="award-tag">2024</span>
+            <div>
+              <h3>慕尼黑工业大学机械专业入学考试满分</h3>
+              <p>以专业入学考试满分成绩录取慕尼黑工业大学硕士项目。</p>
+            </div>
+          </article>
+
+          <article class="award-card">
+            <span class="award-tag">MCM</span>
+            <div>
+              <h3>美国数学建模大赛三等奖</h3>
+              <p>本科期间获一等奖学金、优秀大学生、优秀学生干部。</p>
+            </div>
+          </article>
+
+          <article class="award-card">
+            <span class="award-tag">CSWP</span>
+            <div>
+              <h3>SOLIDWORKS CSWP 专业认证</h3>
+              <p>获得 Certified SOLIDWORKS Professional 专业级机械设计认证。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">EDUCATION</p>
+            <h2 class="section-title">教育经历</h2>
+          </div>
+          <p class="section-desc">机械工程扎实基础与人工智能深造</p>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card">
+            <div class="edu-logo tum">
+              <img src="media/tum-logo.svg" alt="慕尼黑工业大学校徽">
+            </div>
+            <div>
+              <div class="edu-meta">
+                <span>慕尼黑 · 德国</span>
+                <span>2024 — 2027</span>
+              </div>
+              <h3>慕尼黑工业大学（TUM）</h3>
+              <p class="edu-degree">硕士 · 汽车工程（AI 方向）</p>
+              <p class="edu-detail">将车辆工程的系统视角延伸到智能机器人，聚焦具身智能、VLA、强化学习与真实硬件系统部署。</p>
+            </div>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-logo">CNAM</div>
+            <div>
+              <div class="edu-meta">
+                <span>中法联合培养</span>
+                <span>2018 — 2022</span>
+              </div>
+              <h3>法国国立工艺大学（中法联合培养）</h3>
+              <p class="edu-degree">本科 · 机械设计制造及其自动化</p>
+              <p class="edu-honor">本科综合排名第 1 / Top 1% · 本科一等奖学金 · 优秀大学生 · 优秀学生干部</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capability Pipeline -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">ENGINEERING PIPELINE</p>
+            <h2 class="section-title">VLA 工程闭环能力</h2>
+          </div>
+          <p class="section-desc">从数据、训练到真机验证的端到端交付</p>
+        </div>
+
+        <div class="pipeline-grid">
+          <article class="pipe-step">
+            <span class="pipe-num">01</span>
+            <h3>数据采集</h3>
+            <p>围绕真实任务设计遥操作示教流程，记录视觉、动作与关节状态，完成数据检查、清洗与 LeRobot 格式组织。</p>
+          </article>
+          <article class="pipe-step">
+            <span class="pipe-num">02</span>
+            <h3>策略训练</h3>
+            <p>基于 OpenPI / π0.5 与 RL Token 构建模仿学习与残差强化学习流程，迭代数据权重、势函数奖励与策略配置。</p>
+          </article>
+          <article class="pipe-step">
+            <span class="pipe-num">03</span>
+            <h3>真机部署</h3>
+            <p>打通模型异步推理、机器人控制 SDK 与末端执行器，处理控制时延、动作块接缝平滑、限位与失败恢复。</p>
+          </article>
+          <article class="pipe-step">
+            <span class="pipe-num">04</span>
+            <h3>持续验证</h3>
+            <p>在真实机器人环境中开展多轮对照评测与失败案例回流（DAgger / HIL-RL），形成可复现、可迭代的实验闭环。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Languages -->
+    <section class="section" id="languages">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">LANGUAGES</p>
+            <h2 class="section-title">语言能力</h2>
+          </div>
+          <p class="section-desc">适应国际化科研与工程协作环境</p>
+        </div>
+
+        <div class="lang-grid">
+          <article class="lang-card">
+            <div class="lang-left">
+              <span class="lang-code">ZH</span>
+              <div>
+                <h3>中文</h3>
+                <p>母语</p>
+              </div>
+            </div>
+            <span class="lang-level">NATIVE</span>
+          </article>
+
+          <article class="lang-card">
+            <div class="lang-left">
+              <span class="lang-code">EN</span>
+              <div>
+                <h3>英语</h3>
+                <p>CET-6 · IELTS 6.0</p>
+              </div>
+            </div>
+            <span class="lang-level">PROFESSIONAL</span>
+          </article>
+
+          <article class="lang-card">
+            <div class="lang-left">
+              <span class="lang-code">DE</span>
+              <div>
+                <h3>德语</h3>
+                <p>telc C1</p>
+              </div>
+            </div>
+            <span class="lang-level">ADVANCED</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-box">
+        <div>
+          <strong>寻找具身智能 / VLA 算法工程师机会</strong>
+          <p>期待把下一代 VLA 与强化学习策略部署到真实世界机器人系统。</p>
+        </div>
+        <div class="footer-links">
+          <a class="footer-email" href="mailto:509834585@qq.com">509834585@qq.com</a>
+          <a class="footer-phone" href="tel:+8614774710707">14774710707</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
