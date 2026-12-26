@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>熊云鹏 | VLA 与具身智能算法工程师 · 真机作品集</title>
-  <meta name="description" content="熊云鹏个人作品集：聚焦 VLA、Robot Learning、强化学习与真实机器人操作部署，展示 9 项仿真与真机闭环 Demo。">
+  <meta name="description" content="熊云鹏个人作品集：聚焦 VLA、Robot Learning、强化学习与真实机器人操作部署，展示 10 项仿真与真机闭环 Demo。">
   <meta property="og:title" content="熊云鹏 | VLA 与具身智能算法工程师 · 真机作品集">
   <meta property="og:description" content="从机器人数据采集、VLA 策略训练到真实硬件闭环部署的完整项目展示。">
   <link rel="preload" as="image" href="media/profile.jpg">
@@ -52,7 +52,7 @@
               </div>
 
               <div class="hero-actions">
-                <a class="btn btn-primary" href="#work">浏览 9 项真机与仿真 Demo</a>
+                <a class="btn btn-primary" href="#work">浏览 10 项真机与仿真 Demo</a>
                 <a class="btn btn-ghost" href="#awards">NeurIPS 2026 竞赛第 1 名</a>
               </div>
 
@@ -74,7 +74,7 @@
 
           <div class="hero-metrics" aria-label="核心指标">
             <div class="metric-item">
-              <strong>09</strong>
+              <strong>10</strong>
               <span>仿真与真机闭环 Demo</span>
             </div>
             <div class="metric-item">
@@ -104,7 +104,7 @@
           </div>
 
           <div class="filter-bar" role="tablist" aria-label="项目分类筛选">
-            <button class="filter-btn active" type="button" data-filter="all">全部 (9)</button>
+            <button class="filter-btn active" type="button" data-filter="all">全部 (10)</button>
             <button class="filter-btn" type="button" data-filter="vla-rl">VLA 与强化学习</button>
             <button class="filter-btn" type="button" data-filter="sim2real">Sim-to-Real 与仿真</button>
             <button class="filter-btn" type="button" data-filter="vision">视觉闭环与灵巧操作</button>
@@ -287,6 +287,27 @@
                 <span>π0.5 策略</span>
                 <span>RL Token 残差学习</span>
                 <span>双试管精细操作</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="demo-card" data-category="sim2real">
+            <div class="demo-media">
+              <span class="demo-badge">DEMO_10</span>
+              <span class="demo-metric-pill">70% SUCCESS</span>
+              <video controls playsinline preload="metadata" poster="media/posters/sim2real-irregular-grasp-scorer.jpg" aria-label="播放面向不规则物体的 Sim2Real 通用抓取：3D 特权监督打分器演示">
+                <source src="media/sim2real-irregular-grasp-scorer.mp4#t=0.1" type="video/mp4">
+              </video>
+            </div>
+            <div class="demo-body">
+              <p class="demo-kicker">SIM2REAL GRASPING · 3D PRIVILEGED SCORER · 70% SUCCESS</p>
+              <h3>面向不规则物体的 Sim2Real 通用抓取：3D 特权监督打分器</h3>
+              <p class="demo-summary">冻结预训练的 GraspGenX MoE 6-DoF 抓取生成模型权重（仅负责与几何规则一起广撒候选姿态），核心训练后端轻量的 Local PointNet + Self-Attention 4 折 3D 抓取打分器：在 MuJoCo 中通过“读档回滚”全自动获取物理成败与质心偏移特权监督，新异形件 30 秒增量重训即可热部署真机；不规则物体真机抓取成功率达 70%。</p>
+              <div class="demo-tags">
+                <span>GraspGenX MoE</span>
+                <span>Local PointNet + Self-Attention</span>
+                <span>MuJoCo 读档回滚特权监督</span>
+                <span>真机成功率 70%</span>
               </div>
             </div>
           </article>
