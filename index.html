@@ -21,8 +21,8 @@
       </a>
 
       <nav class="topnav" aria-label="主导航">
-        <a href="#publications">学术论文</a>
         <a href="#work">精选 Demo</a>
+        <a href="#publications">学术论文</a>
         <a href="#awards">奖项荣誉</a>
         <a href="#experience">教育背景</a>
         <a href="#capabilities">工程闭环</a>
@@ -91,55 +91,6 @@
               <span>中英德三语工程协作</span>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Publications -->
-    <section class="section" id="publications">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <p class="section-kicker">PUBLICATIONS &amp; TECHNICAL REPORTS</p>
-            <h2 class="section-title">学术论文</h2>
-          </div>
-          <p class="section-desc">具身智能、残差强化学习与双臂真机操作研究</p>
-        </div>
-
-        <div class="pub-list">
-          <article class="pub-card">
-            <div class="pub-header">
-              <h3 class="pub-title pub-title-italic">Wrist Keypoints for Residual Control and Potential-Based Reward Shaping in Bimanual Tube Docking</h3>
-              <span class="pub-badge">第一作者 · IROS论文在投</span>
-            </div>
-            <p class="pub-summary">针对 VLA 图像下采样丢失毫米级对齐精度的问题，提出融合原生右腕关键点观测与距离势能奖励塑形的离线残差强化学习框架（基于冻结 π0.5 + RL Token）；在双臂真机 <strong>360 次评测</strong>（3 随机种子、含未训练小号管零样本迁移）中，将自主对接成功率由 RLT 基线 <strong>41.7% 提升至 67.5%（+25.8%，p &lt; 10<sup>-4</sup>）</strong>。</p>
-            <div class="pub-footer">
-              <div class="pub-tags">
-                <span>Offline Residual RL</span>
-                <span>π0.5 + RL Token</span>
-                <span>Wrist Keypoints</span>
-                <span>双臂真机 360 次评测</span>
-                <span>41.7% → 67.5%</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="pub-card">
-            <div class="pub-header">
-              <h3 class="pub-title">Failure-Driven Flywheel <span class="pub-meta">| 核心贡献者 · arXiv 2026</span></h3>
-              <span class="pub-badge">NeurIPS 竞赛冠军团队技术报告</span>
-            </div>
-            <p class="pub-summary">NeurIPS 2026 RoboSynChallenge 仿真赛与真机决赛双冠军团队技术报告。围绕 π0.5 VLA 与 Phoenix-MWA 世界动作模型，构建失败驱动的数据生成、策略训练及部署优化闭环，结合闭环专家轨迹生成、误差注入与 Loss Masking、Real-to-Sim 对齐及多阶段 Sim &amp; Real Co-training，在 10 项双臂操作任务中实现官方仿真成功率 <strong>80.8%</strong>、真机成功率 <strong>78.0%</strong>，两轮评测均获第一名。</p>
-            <div class="pub-footer">
-              <div class="pub-tags">
-                <span>π0.5 VLA</span>
-                <span>Phoenix-MWA</span>
-                <span>Sim &amp; Real Co-training</span>
-                <span>仿真 80.8% / 真机 78.0%</span>
-              </div>
-              <a class="pub-link" href="https://arxiv.org/abs/2612.46009" target="_blank" rel="noopener noreferrer">论文：https://arxiv.org/abs/2612.46009 ↗</a>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -359,6 +310,55 @@
                 <span>MuJoCo 读档回滚特权监督</span>
                 <span>真机成功率 70%</span>
               </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">PUBLICATIONS &amp; TECHNICAL REPORTS</p>
+            <h2 class="section-title">学术论文</h2>
+          </div>
+          <p class="section-desc">具身智能、残差强化学习与双臂真机操作研究</p>
+        </div>
+
+        <div class="pub-list">
+          <article class="pub-card">
+            <div class="pub-header">
+              <h3 class="pub-title pub-title-italic">Wrist Keypoints for Residual Control and Potential-Based Reward Shaping in Bimanual Tube Docking</h3>
+              <span class="pub-badge">第一作者 · IROS论文在投</span>
+            </div>
+            <p class="pub-summary">针对 VLA 图像下采样丢失毫米级对齐精度的问题，提出融合原生右腕关键点观测与距离势能奖励塑形的离线残差强化学习框架（基于冻结 π0.5 + RL Token）；在双臂真机 <strong>360 次评测</strong>（3 随机种子、含未训练小号管零样本迁移）中，将自主对接成功率由 RLT 基线 <strong>41.7% 提升至 67.5%（+25.8%，p &lt; 10<sup>-4</sup>）</strong>。</p>
+            <div class="pub-footer">
+              <div class="pub-tags">
+                <span>Offline Residual RL</span>
+                <span>π0.5 + RL Token</span>
+                <span>Wrist Keypoints</span>
+                <span>双臂真机 360 次评测</span>
+                <span>41.7% → 67.5%</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-card">
+            <div class="pub-header">
+              <h3 class="pub-title">Failure-Driven Flywheel <span class="pub-meta">| 核心贡献者 · arXiv 2026</span></h3>
+              <span class="pub-badge">NeurIPS 竞赛冠军团队技术报告</span>
+            </div>
+            <p class="pub-summary">NeurIPS 2026 RoboSynChallenge 仿真赛与真机决赛双冠军团队技术报告。围绕 π0.5 VLA 与 Phoenix-MWA 世界动作模型，构建失败驱动的数据生成、策略训练及部署优化闭环，结合闭环专家轨迹生成、误差注入与 Loss Masking、Real-to-Sim 对齐及多阶段 Sim &amp; Real Co-training，在 10 项双臂操作任务中实现官方仿真成功率 <strong>80.8%</strong>、真机成功率 <strong>78.0%</strong>，两轮评测均获第一名。</p>
+            <div class="pub-footer">
+              <div class="pub-tags">
+                <span>π0.5 VLA</span>
+                <span>Phoenix-MWA</span>
+                <span>Sim &amp; Real Co-training</span>
+                <span>仿真 80.8% / 真机 78.0%</span>
+              </div>
+              <a class="pub-link" href="https://arxiv.org/abs/2612.46009" target="_blank" rel="noopener noreferrer">论文：https://arxiv.org/abs/2612.46009 ↗</a>
             </div>
           </article>
         </div>
